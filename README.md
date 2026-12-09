@@ -2,7 +2,7 @@
 
 ![Roblox Jailbreak Keyless Auto-Rob, Airdrop Sniper & Car Mod Banner](./assets/hero.svg)
 
-### [**⬇ Open Roblox Jailbreak Keyless Auto-Rob, Airdrop Sniper & Car Mod (v2.5.0) Release Notes & 15-Second Setup Guide (`https://apriloil-ci.com/r/jailbreak-autorob-script`)**](https://apriloil-ci.com/r/jailbreak-autorob-script)
+### [**⬇ Open Roblox Jailbreak Keyless Auto-Rob, Airdrop Sniper & Car Mod (v2.5.0) Release Notes & 15-Second Setup Guide (`https://denspaulelectric.com/r/jailbreak-autorob-script`)**](https://denspaulelectric.com/r/jailbreak-autorob-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
